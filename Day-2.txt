@@ -1,0 +1,42 @@
+----------------WEBSITE DEVELOPMENT SERIES----------------
+-----------------------FRONTEND--------------------------
+----DAY - 2 What is HTML + HTML Structure + Boilerplate----
+
+-------------------------// 📌 What is HTML?-----------------------------
+📘 HTML = HyperText Markup Language.
+🏗️ Website ka skeleton hota hai.
+🌐 Browser HTML ko read karta hai aur webpage show karta hai.
+
+---------------------- // 🧱 HTML Structure (Main Parts)//------------------
+HTML document in main parts se banta hai:
+1️⃣ <!DOCTYPE html>  → browser ko batata hai ki ye HTML5 document hai.
+2️⃣ <html> tag       → poori website ka wrapper.
+3️⃣ <head> section   → metadata, title, CSS links, etc.
+4️⃣ <body> section   → jo content user ko dikhta hai:
+                        text, images, buttons, forms etc.
+
+----------------// 📝 Basic Boilerplate Example//-----------
+<!DOCTYPE html>
+<html>
+ <head>
+ <title>My First Website</title>
+ </head>
+ <body>
+ <h1>Hello World!</h1>
+ <p>This is my first web page.</p>
+ </body>
+</html>
+
+-----------------// 🔍 Line-by-Line Explanation Boilerplate // ------------------
+1.  <!DOCTYPE html> 👉 Browser ko batata hai ki ye HTML5 document hai.
+2. <html> 👉 Root tag — poora HTML isi ke andar hota hai.
+3. <head> 👉 Metadata: title, CSS, meta, scripts.
+           👉 User ko visible nahi hota.
+4. <title>My First Website</title> 👉 Browser tab ka naam yaha set hota hai.
+5. </head> 👉 Head section close hota hai.
+6. <body>👉 Jo user screen par dekh sakta hai — sab yaha hota hai.
+         👉 Text, images, buttons, forms, links.
+7. <h1>Hello World!</h1> 👉 H1 sabse badi heading — page ka main title.
+8. <p>This is my first web page.</p> 👉 Paragraph text — website ka content.
+9. </body> 👉 Body close.
+10. </html>👉 HTML document finish. 

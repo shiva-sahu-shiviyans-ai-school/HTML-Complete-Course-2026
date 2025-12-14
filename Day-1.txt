@@ -1,0 +1,91 @@
+                WEBSITE DEVELOPMENT SERIES
+                DAY - 1 BASIC PREREQUISITES
+
+------------// 🌐 Internet Basics //----------
+
+- Internet ek global network hai jisme computers 
+  connected hote hain.
+- Jab aap browser me website type karte ho 🧑‍💻
+- aapka computer (client) request bhejta hai server ko,
+  aur server webpage wapas send karta hai.
+- Google, YouTube, Instagram sab isi client-server model 
+  par chalti hain.
+
+----- // 💻 What is Web Development?//----------
+- Web development matlab websites aur web apps banana 
+— jo aap dekh sakte ho 👀 (frontend)
+- aur jo background me hota hai ⚙️ (backend).
+
+----------------// 🎨 Frontend//----------------
+Frontend me sab kuch jo user dekh sakta hai 
+& interact kar sakta hai: layout, buttons, colors,
+ images, UI/UX 🎭
+Tech: HTML + CSS + JavaScript
+
+-------------// ⚙️ Backend//------------------
+Backend wo sab jo user nahi dekh sakta:
+login, security, logic, data, databases 🔐
+Tech: Node.js, Python, Java
+DB: MySQL, MongoDB 🗄️
+
+----------------// 🍽️ Simple Example//---------------
+Frontend = Restaurant table + menu 🍽️
+Backend = Kitchen jaha asli kaam hota hai 👨‍🍳
+ 
+---------------// 📚 What will we learn?//------------
+HTML, CSS, JavaScript
+Internet basics, hosting basics,
+and real projects banana 🚀
+ 
+--------------// 🛠️ Tools Required//------------------
+🧑‍💻 VS Code (coding ke liye)
+🌐 Chrome ya koi bhi browser (test karne ke liye) 
+
+
+
+
+
+
+------------------Website Development Series------------------
+------------------Day 1 – Basic Prerequisites------------------
+
+------------------🌐 Internet Basics------------------
+
+The internet is a global network where computers are connected.
+
+When you type a website in your browser 🧑‍💻
+
+your computer (client) sends a request to the server,
+and the server sends the webpage back to you.
+
+Google, YouTube, Instagram — all work on this client-server model.
+
+------------------💻 What is Web Development?------------------
+
+Web development means creating websites and web applications —
+everything you can see 👀 (frontend)
+and everything happening in the background ⚙️ (backend).
+
+------------------🎨 Frontend------------------
+
+Frontend includes everything the user can see
+and interact with: layout, buttons, colors, images, UI/UX 🎭
+Technologies: HTML + CSS + JavaScript
+
+------------------⚙️ Backend------------------
+
+Backend is everything the user cannot see:
+login system, security, logic, data, databases 🔐
+Technologies: Node.js, Python, Java
+Databases: MySQL, MongoDB 🗄️
+
+------------------🍽️ Simple Example------------------
+
+Frontend = The restaurant table and menu 🍽️
+Backend = The kitchen where the real work happens 👨‍🍳
+
+
+------------------🛠️ Tools Required------------------
+
+🧑‍💻 VS Code (for coding)
+🌐 Chrome or any browser (for testing) 
